@@ -1,7 +1,15 @@
-### Hi, I'm Amogh
+<div align="center">
 
-I track my AI coding-agent token burn on the public leaderboard:
+### Amogh Khairate
 
-[![ai tokens burned](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwhoburnedmore.com%2Fapi%2Fu%2Fkhairateamogh&query=%24.periods.all.tokens&label=ai%20tokens%20burned&color=f97316)](https://whoburnedmore.com/u/khairateamogh) [![leaderboard rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwhoburnedmore.com%2Fapi%2Fu%2Fkhairateamogh&query=%24.profile.allTimeRank&label=leaderboard%20rank&color=1f6feb)](https://whoburnedmore.com/u/khairateamogh)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://whoburnedmore.com/api/embeds/khairateamogh?style=signature&theme=dark&accent=ember&period=all">
+  <source media="(prefers-color-scheme: light)" srcset="https://whoburnedmore.com/api/embeds/khairateamogh?style=signature&theme=light&accent=ember&period=all">
+  <img alt="khairateamogh's AI coding-token burn on whoburnedmore" src="https://whoburnedmore.com/api/embeds/khairateamogh?style=signature&theme=dark&accent=ember&period=all">
+</picture>
 
-**→ [whoburnedmore.com/u/khairateamogh](https://whoburnedmore.com/u/khairateamogh)**
+[![whoburnedmore](https://api.whoburnedmore.com/v1/badge/khairateamogh.svg)](https://whoburnedmore.com/u/khairateamogh?utm_source=github&utm_medium=profile&utm_campaign=usage-card)
+
+<sub>Every token my coding agents burned, live on <a href="https://whoburnedmore.com/u/khairateamogh?utm_source=github&utm_medium=profile&utm_campaign=usage-card">whoburnedmore.com/u/khairateamogh</a></sub>
+
+</div>
